@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function countChars(str) {
+     let str=prompt("Enter a character to count:");
+    let freq = {};
+
+    for (let char of str) {
+    freq[char] = (freq[char] || 0) + 1;
+  }
+
+  return freq;
+}
+let result=countChars(str);
+console.log(result);
+    </script>
+</body>
+</html>
